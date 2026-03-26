@@ -19,6 +19,7 @@ const hindSiliguri = Hind_Siliguri({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://medislot.tnxbd.com"),
   title: "MediSlot – Clinic Software by TNXBD IT Solution | Bangladesh",
   description: "Modern healthcare & clinic management software in Bangladesh. TNXBD delivers MediSlot with setup, training, and 24/7 support. Manage appointments, billing, and pharmacy with ease.",
   keywords: [

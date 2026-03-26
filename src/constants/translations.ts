@@ -87,12 +87,12 @@ export const translations = {
       badge: "Get in Touch",
       title: "Start Your Digital Journey",
       subtitle: "Join hundreds of clinics across Bangladesh.",
-      form: {
-        name: "Clinic Name",
-        phone: "Phone Number",
-        message: "Your Message",
-        send: "Send to WhatsApp",
-      }
+      form_title: "Request a Free Demo",
+      form_subtitle: "Leave your details and we'll show you how MediSlot can transform your clinic.",
+      label_name: "Your Name",
+      label_phone: "Phone Number",
+      label_clinic: "Clinic Name",
+      button: "Send WhatsApp Request",
     },
     privacy: {
       title: "Privacy Policy",
@@ -202,12 +202,12 @@ export const translations = {
       badge: "যোগাযোগ করুন",
       title: "আপনার ডিজিটাল যাত্রা শুরু করুন",
       subtitle: "বাংলাদেশের শত শত ক্লিনিকের সাথে যোগ দিন।",
-      form: {
-        name: "ক্লিনিকের নাম",
-        phone: "ফোন নম্বর",
-        message: "আপনার মেসেজ",
-        send: "হোয়াটসঅ্যাপে পাঠান",
-      }
+      form_title: "ফ্রি ডেমো রিকোয়েস্ট করুন",
+      form_subtitle: "আপনার তথ্য দিন, আমরা দেখাব কীভাবে MediSlot আপনার ক্লিনিককে আরও দক্ষ করে তুলবে।",
+      label_name: "আপনার নাম",
+      label_phone: "ফোন নম্বর",
+      label_clinic: "ক্লিনিকের নাম",
+      button: "হোয়াটসঅ্যাপ রিকোয়েস্ট পাঠান",
     },
     privacy: {
       title: "প্রাইভেসি পলিসি",
